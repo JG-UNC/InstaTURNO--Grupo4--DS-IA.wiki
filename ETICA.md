@@ -15,7 +15,7 @@ Córdoba Data Solutions
 Los integrantes del grupo deberán matricularse en el Colegio de Profesionales de Ciencias Informáticas de Córdoba para ejercer la profesión.
 
 3. Si un integrante del grupo no realiza el trámite de matriculación, qué pena le corresponde a nivel provincial.
-Si un integrante no realiza el trámite de matriculación, será penalizado según la normativa provincial correspondiente, lo que puede incluir multas y la imposibilidad de ejercer la profesión legalmente (según Ley 7642-87). En concreto, el art. 6 de esta ley establece que quien ejerza las profesiones incluidas en ella sin la correspondiente matriculación serán penados con multas en dinero que oscilarán entre diez (10)9 y quinientas (500) veces el valor del derecho de inscripción en la matrícula.
+Si un integrante no realiza el trámite de matriculación, será penalizado según la normativa provincial correspondiente, lo que puede incluir multas y la imposibilidad de ejercer la profesión legalmente (según Ley 7642-87). En concreto, el art. 6 de esta ley establece que quien ejerza las profesiones incluidas en ella sin la correspondiente matriculación serán penados con multas en dinero que oscilarán entre diez (10) y quinientas (500) veces el valor del derecho de inscripción en la matrícula.
 
 
 4. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
