@@ -38,7 +38,8 @@
 > - Garantizar una transición fluida y respetar los términos del contrato de servicio.
 > - No obstaculizar ni sabotear el cambio de proveedor.
 
-**PARTE 2**
+# PARTE 2:
+
 **1. Enumerar los pasos para que el programa sea parte del Registro Nacional de software.**
 > Para que el programa sea parte del Registro Nacional de Software en Argentina, se deben seguir los siguientes procedimientos:
 > 
