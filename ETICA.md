@@ -37,3 +37,42 @@
 > - Cooperar con el nuevo proveedor.
 > - Garantizar una transición fluida y respetar los términos del contrato de servicio.
 > - No obstaculizar ni sabotear el cambio de proveedor.
+
+**PARTE 2**
+**1. Enumerar los pasos para que el programa sea parte del Registro Nacional de software.**
+> Para que el programa sea parte del Registro Nacional de Software en Argentina, se deben seguir los siguientes procedimientos:
+> 
+> -1- Ingresar a TAD-Inscripción de obra publicada – Software (módulo de tramites a distancia) e iniciar el trámite.
+> 
+>- 2- Completar los datos requeridos.
+> 
+>- 3- Subir la documentación obligatoria y complementaria.
+> 
+> -4- Anotar el número de expediente electrónico parara tenerlo presente ante cualquier consulta posterior en la DNDA (Dirección Nacional del Derecho de Autor)
+
+**2. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software.**
+> La Ley 11.723 de propiedad intelectual en Argentina protege al software ante la replicación no autorizada, al reconocerlo como una obra protegida por derechos de autor y otorgar al titular de los derechos de autor el derecho exclusivo de autorizar o prohibir su reproducción. Esto le permite al titular tomar medidas legales contra cualquier replicación no autorizada del código de software para proteger sus derechos y salvaguardar el software contra la infracción.
+
+**3. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
+> En caso de que otro integrante del grupo reutilice el código para fines personales a nivel internacional, la empresa puede respaldarse legalmente en el Convenio sobre la Ciberdelincuencia de Budapest (2001), que busca combatir delitos informáticos mediante la armonización de leyes nacionales y la cooperación internacional. Este convenio proporciona un marco legal para combatir delitos informáticos, incluyendo la infracción de derechos de autor y la utilización no autorizada de software.
+
+**4. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
+> Si los datos de la base de datos son adulterados de manera externa a nivel internacional, el instrumento legal que respalda a la empresa sería nuevamente el Convenio sobre la Ciberdelincuencia de Budapest, que proporciona herramientas legales y procedimientos para investigar, prevenir y sancionar delitos informáticos, incluyendo la adulteración de datos.  > - Legalmente, el grupo debe proceder con la denuncia ante las autoridades pertinentes y puede iniciar acciones legales por violación de la confidencialidad y uso indebido de información, de acuerdo a la Ley de Protección de Datos Personales (Ley 25.326).
+ 
+**5. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.**
+> La Ley de Protección de Datos Personales en Argentina (Ley 25326) establece los principios y regulaciones para el tratamiento de datos personales. Según esta Ley, la implementación de seguridad debe realizarse de manera adecuada para proteger la integridad, confidencialidad y disponibilidad de los datos personales. Es necesario cumplir con los siguientes requisitos:
+
+> - Evaluación de riesgos: Realizar una evaluación de riesgos para identificar las posibles amenazas y vulnerabilidades que puedan afectar la seguridad de los datos personales.
+
+> - Medidas de seguridad técnicas y organizativas: Implementar medidas técnicas y organizativas apropiadas, como el uso de cifrado de datos, sistemas de control de acceso, políticas de gestión de contraseñas, entre otras, para garantizar la seguridad de los datos.
+> - Designación de un responsable de seguridad: Designar a una persona responsable de la seguridad de los datos personales dentro de la organización.
+> - Capacitación del personal: Capacitar al personal sobre las políticas y procedimientos de seguridad de datos para garantizar su cumplimiento.
+> - Notificación de incidentes de seguridad: Notificar cualquier incidente de seguridad que pueda afectar la protección de los datos personales a la autoridad de control competente y, en algunos casos, a los individuos afectados.
+ 
+**6. Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
+> Si un usuario denuncia a la empresa por divulgación de sus datos personales, puede recurrir a la Ley de Protección de Datos Personales (Ley 25326) en Argentina. La empresa puede respaldarse jurídicamente demostrando que ha implementado medidas de seguridad adecuadas para proteger los datos personales del usuario, cumpliendo así con las disposiciones de la ley. Además, la empresa debe demostrar que ha actuado de manera diligente para prevenir la divulgación no autorizada de los datos y que ha seguido los procedimientos adecuados en caso de un incidente de seguridad.
+
+
+
+
+
