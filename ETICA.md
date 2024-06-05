@@ -43,13 +43,13 @@
 **1. Enumerar los pasos para que el programa sea parte del Registro Nacional de software.**
 > Para que el programa sea parte del Registro Nacional de Software en Argentina, se deben seguir los siguientes procedimientos:
 > 
-> -1- Ingresar a TAD-Inscripción de obra publicada – Software (módulo de tramites a distancia) e iniciar el trámite.
+>- 1- Ingresar a TAD-Inscripción de obra publicada – Software (módulo de tramites a distancia) e iniciar el trámite.
 > 
 >- 2- Completar los datos requeridos.
 > 
 >- 3- Subir la documentación obligatoria y complementaria.
 > 
-> -4- Anotar el número de expediente electrónico parara tenerlo presente ante cualquier consulta posterior en la DNDA (Dirección Nacional del Derecho de Autor)
+>- 4- Anotar el número de expediente electrónico parara tenerlo presente ante cualquier consulta posterior en la DNDA (Dirección Nacional del Derecho de Autor)
 
 **2. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software.**
 > La Ley 11.723 de propiedad intelectual en Argentina protege al software ante la replicación no autorizada, al reconocerlo como una obra protegida por derechos de autor y otorgar al titular de los derechos de autor el derecho exclusivo de autorizar o prohibir su reproducción. Esto le permite al titular tomar medidas legales contra cualquier replicación no autorizada del código de software para proteger sus derechos y salvaguardar el software contra la infracción.
